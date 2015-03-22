@@ -1,6 +1,6 @@
 gpick uses SCons build system, so first of all you need SCons installed (http://www.scons.org)
 
-Check that you have all required [dependencies](BuildingDependencies.md)
+Check that you have all required [dependencies](BuildingDependencies)
 
 Typing `scons` should successfully compile all source files and create executable file in _build/source_ directory
 

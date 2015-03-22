@@ -1,5 +1,5 @@
 Group and Sort groups colors according to similarity in the channel you choose, and then sorts each group.
-As with [MixColors](MixColors.md), [Generate](Generate.md), and [Variations](Variations.md), shows a realtime preview of the result.
+As with [MixColors](MixColors), [Generate](Generate), and [Variations](Variations), shows a realtime preview of the result.
 
 If you have used a recent version of the GIMP Palette Sort plugin, the idea is very similar; the main difference is that GIMP's Palette Sort uses 'partitioning', which finds contiguous blocks of the palette which have similar values in the specified channel, whereas Gpick uses 'grouping', which selects all of the colors in the palette, contiguous or not, which have similar values in the specified channel. The difference is very much like the difference between Fuzzy Select tool and Select By Color in GIMP; GIMP's palette sort finds local groups, Gpick's Group and Sort finds global groups.
 

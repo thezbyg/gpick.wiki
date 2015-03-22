@@ -3,7 +3,7 @@ Generate a color scheme from a base color.
 ![](images/generate-scheme.png)
 
 This demo image shows both colorscheme generation panes: The primary one, accessible via the tabbed
-interface, and the secondary one, selectable via the View->Secondary View [Menu](Menu.md). These are identical in function.
+interface, and the secondary one, selectable via the View->Secondary View [Menu](Menu). These are identical in function.
 
 More commonly you would have a different type of tool in the top and bottom panes; this setup was just for illustrative purposes.
 The number of colors generated depends on what `Type` of scheme you select.
@@ -47,5 +47,5 @@ The number of colors generated depends on what `Type` of scheme you select.
 
 # See Also
 
-  * [Generate](Generate.md) : Generate color schemes for each of the selected palette colors.
+  * [Generate](Generate) : Generate color schemes for each of the selected palette colors.
   * [Wikipedia on Color Schemes](http://en.wikipedia.org/wiki/Color_scheme)

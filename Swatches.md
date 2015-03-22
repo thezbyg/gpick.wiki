@@ -10,7 +10,7 @@ Adjusting the ColorSliders changes the color in the currently active slot.
   * `Right    ` Activate the slot after this one. ie. Move clockwise.
   * `Leftclick    ` Activate the clicked-on swatch
   * `Drag from central cell    ` Activate floating color picker
-  * `Drag from other cell    ` Drag a standard color, droppable on another cell, any color panel or in the [PaletteList](PaletteList.md).
+  * `Drag from other cell    ` Drag a standard color, droppable on another cell, any color panel or in the [PaletteList](PaletteList).
   * `1-6    ` Activate one of the numbered slots.
   * `A    ` Add all colors to palette
   * `E    ` Edit the color in textual format, eg. "rgb(0, 176, 0)". Uses whichever format is chosen for Display in the 'Edit Converters' dialog.

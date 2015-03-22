@@ -9,7 +9,7 @@ want to see how the ramp you're working on fits with the next segment.)
   * `Start`, `Middle`, and `End` colors: The waypoints making up the color blend
   * `Start steps` : how many intermediate colors to calculate between Start and Middle (including Middle, so steps=2 produces 1 intermediate color)
   * `End steps` : how many intermediate colors to calculate between Middle and End (including End)
-  * `Type` : Blending type. Identical to the Type found in [MixColors](MixColors.md)
+  * `Type` : Blending type. Identical to the Type found in [MixColors](MixColors)
 
 # Actions
 
@@ -24,5 +24,5 @@ want to see how the ramp you're working on fits with the next segment.)
 
 # See Also
 
-  * [MixColors](MixColors.md) : Generate blends between each of an arbitrary number of colors.
-  * [ColorSliders](ColorSliders.md) : Includes a description of the differences between the colorspaces you can choose for Type.
+  * [MixColors](MixColors) : Generate blends between each of an arbitrary number of colors.
+  * [ColorSliders](ColorSliders) : Includes a description of the differences between the colorspaces you can choose for Type.

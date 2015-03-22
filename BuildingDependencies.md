@@ -1,6 +1,6 @@
 ## Building
 
-Gpick uses SCons building system ([more about building](Building.md))
+Gpick uses SCons building system ([more about building](Building))
 
 ## Tools
 

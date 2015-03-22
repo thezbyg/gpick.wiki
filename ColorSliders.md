@@ -1,4 +1,4 @@
-The Color Sliders subpane mainly includes sliders which alter the color in the active [swatch](Swatches.md) slot. Exactly which colorspaces the sliders are shown for can be configured in the [Preferences](Preferences.md) ('Enabled color spaces' in the 'Picker' tab.)
+The Color Sliders subpane mainly includes sliders which alter the color in the active [swatch](Swatches) slot. Exactly which colorspaces the sliders are shown for can be configured in the [Preferences](Preferences) ('Enabled color spaces' in the 'Picker' tab.)
 
 A few secondary functions that this subpane performs are:
   * Allow you to tweak the color picker behaviour (radius to sample from, sample weighting falloff, and zoom level of the magnified display.)
@@ -11,7 +11,7 @@ A few secondary functions that this subpane performs are:
 
 ## Color models available
 
-Not all of these may be shown, according to your selection in the [Preferences](Preferences.md) ('Enabled color spaces' in the 'Picker' tab.)
+Not all of these may be shown, according to your selection in the [Preferences](Preferences) ('Enabled color spaces' in the 'Picker' tab.)
 
 
   * [RGB](http://en.wikipedia.org/wiki/RGB) : standard sRGB color model used for image data.
@@ -42,4 +42,4 @@ In the 'Info' section, there is a color panel with text overlaid, reading "Sampl
 
 # See Also
 
-  * [Swatches](Swatches.md)
+  * [Swatches](Swatches)

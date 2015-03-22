@@ -18,7 +18,7 @@ https://github.com/microcai/gentoo-zh/tree/master/app-misc/gpick
 | [![](images/opensuse-1click-install.png)](http://download.opensuse.org/repositories/home:/ketheriel:/gpick/openSUSE_11.4/gpick.ymp) | [![](images/opensuse-1click-install.png)](http://download.opensuse.org/repositories/home:/ketheriel:/gpick/openSUSE_Factory/gpick.ymp) | [![](images/opensuse-1click-install.png)](http://download.opensuse.org/repositories/home:/ketheriel:/gpick/openSUSE_Tumbleweed/gpick.ymp) |
 
 # Building from source
-Building procedure and requirements are described here: [Building](Building.md)
+Building procedure and requirements are described here: [Building](Building)
 
 # Windows
 An executable setup is available in the [Downloads](http://code.google.com/p/gpick/downloads/list) page for Microsoft Windows operating system

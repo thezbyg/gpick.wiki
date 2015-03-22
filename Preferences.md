@@ -8,7 +8,7 @@
   * **S**`tart in system tray    `Send Gpick to the system tray as soon as it is launched.
 
 **NOTE:** You can pick colors and add them to your palette even with Gpick in its system-tray state.
-Just click and drag on the Gpick icon, moving to wherever you want to pick from. This will show the [floating color picker](ColorPicker.md). It's also convenient to
+Just click and drag on the Gpick icon, moving to wherever you want to pick from. This will show the [floating color picker](ColorPicker). It's also convenient to
 use the measuring function (`M`, `Ctrl+M`) via this method.
 
 # _Picker_
@@ -57,7 +57,7 @@ If you don't know what this setting does, chances are you don't need to change i
 # _Color Names_
 
   * **I**`mprecision postfix    `When auto-choosing a name for a color, add "~" to the end if the match is not exact.
-  * Tool color naming: When adding colors to the palette from the various tools (see [ToolPanel](ToolPanel.md) and [PaletteList](PaletteList.md)), how are the color names set?
+  * Tool color naming: When adding colors to the palette from the various tools (see [ToolPanel](ToolPanel) and [PaletteList](PaletteList)), how are the color names set?
     * **E**`mpty    `(blank name)
     * **A**`utomatic Name    `(Match the color to a name using Gpick's database of named colors)
     * **T**`ool specific    `(A name specific to the tool, for example "Pompadour 25 mix 75 Firebrick")

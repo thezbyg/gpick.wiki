@@ -122,7 +122,7 @@ This is a list of quantization settings which match a known console / computer s
   * VGA 18bit (262144 colors): Steps=64
   * Current 24bit/32bit displays : Steps=256 (which of course will have no visually apparent effect.)
 
-These values are also compatible with the RGB limiter in [http://code.google.com/p/grafx2](GraFX2.md), except that the 'Clip top end' option
+These values are also compatible with the RGB limiter in [http://code.google.com/p/grafx2](GraFX2), except that the 'Clip top end' option
 is not available.
 
 See also (on Wikipedia):

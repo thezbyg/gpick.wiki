@@ -49,5 +49,5 @@ From these examples, you may have understood that this method is based on nestin
 
 # See Also
 
-  * [MixColors](MixColors.md) : Generate blends between each of an arbitrary number of colors.
-  * [BlendColors](BlendColors.md) : Generate blends with context.
+  * [MixColors](MixColors) : Generate blends between each of an arbitrary number of colors.
+  * [BlendColors](BlendColors) : Generate blends with context.
