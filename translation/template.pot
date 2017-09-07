@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
+# This file is distributed under the same license as the gpick package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: gpick 0.2.5rc1\n"
+"Project-Id-Version: gpick 0.2.6rc1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-01-09 00:06+0200\n"
+"POT-Creation-Date: 2017-09-07 20:13+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -26,106 +26,120 @@ msgstr ""
 msgid "blend"
 msgstr ""
 
-#: source/BlendColors.cpp:308 source/BrightnessDarkness.cpp:260
-#: source/ColorMixer.cpp:321 source/ColorPicker.cpp:367
-#: source/GenerateScheme.cpp:444 source/LayoutPreview.cpp:405
-#: source/Variations.cpp:331 source/uiDialogOptions.cpp:215
-#: source/uiDialogOptions.cpp:234
+#: source/BlendColors.cpp:262 source/BrightnessDarkness.cpp:226
+#: source/ClosestColors.cpp:175 source/ColorMixer.cpp:304
+#: source/ColorPicker.cpp:313 source/GenerateScheme.cpp:429
+#: source/LayoutPreview.cpp:368 source/Variations.cpp:325
+#: source/uiDialogOptions.cpp:261 source/uiDialogOptions.cpp:276
 msgid "_Add to palette"
 msgstr ""
 
-#: source/BlendColors.cpp:314 source/BrightnessDarkness.cpp:265
-#: source/ColorMixer.cpp:326 source/ColorPicker.cpp:371
-#: source/GenerateScheme.cpp:449 source/LayoutPreview.cpp:410
-#: source/Variations.cpp:336
+#: source/BlendColors.cpp:266 source/BrightnessDarkness.cpp:230
+#: source/ClosestColors.cpp:179 source/ColorMixer.cpp:309
+#: source/ColorPicker.cpp:317 source/GenerateScheme.cpp:434
+#: source/LayoutPreview.cpp:373 source/Variations.cpp:330
 msgid "A_dd all to palette"
 msgstr ""
 
-#: source/BlendColors.cpp:320 source/BrightnessDarkness.cpp:271
-#: source/ColorMixer.cpp:333 source/ColorPicker.cpp:377
-#: source/GenerateScheme.cpp:456 source/LayoutPreview.cpp:416
-#: source/Variations.cpp:343 source/uiDialogOptions.cpp:220
-#: source/uiDialogOptions.cpp:239
-msgid "_Copy to clipboard"
-msgstr ""
-
-#: source/BlendColors.cpp:374 source/GenerateScheme.cpp:485
+#: source/BlendColors.cpp:316 source/GenerateScheme.cpp:463
 msgid "_Reset"
 msgstr ""
 
-#: source/BlendColors.cpp:517
+#: source/BlendColors.cpp:438
 msgid "Start:"
 msgstr ""
 
-#: source/BlendColors.cpp:533
+#: source/BlendColors.cpp:451
 msgid "Middle:"
 msgstr ""
 
-#: source/BlendColors.cpp:551
+#: source/BlendColors.cpp:465
 msgid "End:"
 msgstr ""
 
-#: source/BlendColors.cpp:568 source/GenerateScheme.cpp:875
-#: source/uiDialogGenerate.cpp:237 source/uiDialogMix.cpp:249
+#: source/BlendColors.cpp:479 source/GenerateScheme.cpp:810
+#: source/uiDialogGenerate.cpp:217 source/uiDialogMix.cpp:272
 #: source/transformation/ColorVisionDeficiency.cpp:363
 msgid "Type:"
 msgstr ""
 
-#: source/BlendColors.cpp:570 source/ColorWheelType.cpp:56
-#: source/uiDialogMix.cpp:251
+#: source/BlendColors.cpp:481 source/ColorWheelType.cpp:56
+#: source/uiDialogMix.cpp:274 source/tools/ColorSpaceSampler.cpp:236
 msgid "RGB"
 msgstr ""
 
-#: source/BlendColors.cpp:571 source/uiDialogMix.cpp:252
+#: source/BlendColors.cpp:482 source/uiDialogMix.cpp:275
+#: source/tools/ColorSpaceSampler.cpp:237
 msgid "HSV"
 msgstr ""
 
-#: source/BlendColors.cpp:572 source/uiDialogMix.cpp:253
-msgid "HSV shortest hue distance"
-msgstr ""
-
-#: source/BlendColors.cpp:573 source/uiDialogMix.cpp:254
+#: source/BlendColors.cpp:483 source/uiDialogMix.cpp:276
+#: source/tools/ColorSpaceSampler.cpp:239
 msgid "LAB"
 msgstr ""
 
-#: source/BlendColors.cpp:582
+#: source/BlendColors.cpp:484 source/uiDialogMix.cpp:277
+#: source/tools/ColorSpaceSampler.cpp:240
+msgid "LCH"
+msgstr ""
+
+#: source/BlendColors.cpp:490
 msgid "Start steps:"
 msgstr ""
 
-#: source/BlendColors.cpp:590
+#: source/BlendColors.cpp:497
 msgid "End steps:"
 msgstr ""
 
-#: source/BlendColors.cpp:627
+#: source/BlendColors.cpp:523
 msgid "Blend colors"
 msgstr ""
 
-#: source/BrightnessDarkness.cpp:86
+#: source/BrightnessDarkness.cpp:81
 msgid "brightness darkness"
 msgstr ""
 
-#: source/BrightnessDarkness.cpp:287 source/ColorMixer.cpp:373
-#: source/ColorPicker.cpp:387 source/GenerateScheme.cpp:469
-#: source/LayoutPreview.cpp:430 source/Variations.cpp:383
+#: source/BrightnessDarkness.cpp:244 source/ClosestColors.cpp:192
+#: source/ColorMixer.cpp:350 source/ColorPicker.cpp:327
+#: source/GenerateScheme.cpp:447 source/LayoutPreview.cpp:388
+#: source/Variations.cpp:371
 msgid "_Edit..."
 msgstr ""
 
-#: source/BrightnessDarkness.cpp:292 source/ColorMixer.cpp:378
-#: source/ColorPicker.cpp:391 source/GenerateScheme.cpp:474
-#: source/LayoutPreview.cpp:435 source/Variations.cpp:388
+#: source/BrightnessDarkness.cpp:248 source/ClosestColors.cpp:196
+#: source/ColorMixer.cpp:355 source/ColorPicker.cpp:331
+#: source/GenerateScheme.cpp:452 source/LayoutPreview.cpp:393
+#: source/Variations.cpp:376
 msgid "_Paste"
 msgstr ""
 
-#: source/BrightnessDarkness.cpp:385
+#: source/BrightnessDarkness.cpp:313
 msgid "Brightness"
 msgstr ""
 
-#: source/BrightnessDarkness.cpp:385
+#: source/BrightnessDarkness.cpp:313
 msgid "Darkness"
 msgstr ""
 
-#: source/BrightnessDarkness.cpp:431
+#: source/BrightnessDarkness.cpp:345
 msgid "Brightness Darkness"
+msgstr ""
+
+#: source/ClosestColors.cpp:68
+msgid "closest color"
+msgstr ""
+
+#: source/ClosestColors.cpp:122
+msgid "target"
+msgstr ""
+
+#: source/ClosestColors.cpp:126
+#, c-format
+msgid "match %d"
+msgstr ""
+
+#: source/ClosestColors.cpp:410
+msgid "Closest colors"
 msgstr ""
 
 #: source/ColorMixer.cpp:66
@@ -144,157 +158,161 @@ msgstr ""
 msgid "Difference"
 msgstr ""
 
-#: source/ColorMixer.cpp:70 source/ColorPicker.cpp:1180
-#: source/ColorPicker.cpp:1194 source/ColorSpaceType.cpp:30
-#: source/ColorSpaceType.cpp:37 source/Variations.cpp:66
+#: source/ColorMixer.cpp:70 source/ColorPicker.cpp:1047
+#: source/ColorPicker.cpp:1061 source/ColorSpaceType.cpp:31
+#: source/ColorSpaceType.cpp:38 source/Variations.cpp:66
 msgid "Hue"
 msgstr ""
 
-#: source/ColorMixer.cpp:71 source/ColorPicker.cpp:1180
-#: source/ColorPicker.cpp:1194 source/ColorSpaceType.cpp:31
-#: source/ColorSpaceType.cpp:38 source/Variations.cpp:67
+#: source/ColorMixer.cpp:71 source/ColorPicker.cpp:1047
+#: source/ColorPicker.cpp:1061 source/ColorSpaceType.cpp:32
+#: source/ColorSpaceType.cpp:39 source/Variations.cpp:67
 msgid "Saturation"
 msgstr ""
 
-#: source/ColorMixer.cpp:72 source/ColorPicker.cpp:1194
-#: source/ColorPicker.cpp:1236 source/ColorPicker.cpp:1250
-#: source/ColorSpaceType.cpp:39 source/ColorSpaceType.cpp:59
-#: source/ColorSpaceType.cpp:66 source/Variations.cpp:68
+#: source/ColorMixer.cpp:72 source/ColorPicker.cpp:1061
+#: source/ColorPicker.cpp:1103 source/ColorPicker.cpp:1117
+#: source/ColorSpaceType.cpp:40 source/ColorSpaceType.cpp:60
+#: source/ColorSpaceType.cpp:67 source/Variations.cpp:68
 msgid "Lightness"
 msgstr ""
 
-#: source/ColorMixer.cpp:114
+#: source/ColorMixer.cpp:110
 msgid "color mixer"
 msgstr ""
 
-#: source/ColorMixer.cpp:234
+#: source/ColorMixer.cpp:217
 msgid "secondary"
 msgstr ""
 
-#: source/ColorMixer.cpp:238 source/Variations.cpp:229
+#: source/ColorMixer.cpp:221 source/Variations.cpp:226
 #, c-format
 msgid "primary %d"
 msgstr ""
 
-#: source/ColorMixer.cpp:244
+#: source/ColorMixer.cpp:227
 #, c-format
 msgid "result %d"
 msgstr ""
 
-#: source/ColorMixer.cpp:704
+#: source/ColorMixer.cpp:647
 msgid "Opacity:"
 msgstr ""
 
-#: source/ColorMixer.cpp:732
+#: source/ColorMixer.cpp:670
 msgid "Color mixer"
 msgstr ""
 
-#: source/ColorPicker.cpp:424
+#: source/ColorPicker.cpp:357
 msgid "Press Spacebar to sample color under mouse pointer"
 msgstr ""
 
-#: source/ColorPicker.cpp:699 source/uiConverter.cpp:163
+#: source/ColorPicker.cpp:609 source/uiConverter.cpp:167
 msgid "Copy"
 msgstr ""
 
-#: source/ColorPicker.cpp:703 source/uiConverter.cpp:172
+#: source/ColorPicker.cpp:613 source/uiConverter.cpp:176
 msgid "Paste"
 msgstr ""
 
-#: source/ColorPicker.cpp:709 source/uiColorInput.cpp:119
+#: source/ColorPicker.cpp:619 source/uiColorInput.cpp:99
 msgid "Edit"
 msgstr ""
 
-#: source/ColorPicker.cpp:771 source/uiApp.cpp:1012
-#: source/uiDialogSort.cpp:222
+#: source/ColorPicker.cpp:675 source/uiApp.cpp:789 source/uiDialogSort.cpp:223
+#: source/uiImportExport.cpp:98
 msgid "None"
 msgstr ""
 
-#: source/ColorPicker.cpp:772
+#: source/ColorPicker.cpp:676
 msgid "Linear"
 msgstr ""
 
-#: source/ColorPicker.cpp:773
+#: source/ColorPicker.cpp:677
 msgid "Quadratic"
 msgstr ""
 
-#: source/ColorPicker.cpp:774
+#: source/ColorPicker.cpp:678
 msgid "Cubic"
 msgstr ""
 
-#: source/ColorPicker.cpp:775
+#: source/ColorPicker.cpp:679
 msgid "Exponential"
 msgstr ""
 
-#: source/ColorPicker.cpp:951
+#: source/ColorPicker.cpp:821
 msgid "Click on swatch area to begin adding colors to palette"
 msgstr ""
 
-#: source/ColorPicker.cpp:1143
+#: source/ColorPicker.cpp:935
+msgid "Pick color"
+msgstr ""
+
+#: source/ColorPicker.cpp:1010
 msgid "Settings"
 msgstr ""
 
-#: source/ColorPicker.cpp:1153
+#: source/ColorPicker.cpp:1020
 msgid "Oversample:"
 msgstr ""
 
-#: source/ColorPicker.cpp:1160
+#: source/ColorPicker.cpp:1027
 msgid "Falloff:"
 msgstr ""
 
-#: source/ColorPicker.cpp:1167
+#: source/ColorPicker.cpp:1034
 msgid "Zoom:"
 msgstr ""
 
-#: source/ColorPicker.cpp:1180 source/ColorSpaceType.cpp:32
+#: source/ColorPicker.cpp:1047 source/ColorSpaceType.cpp:33
 msgid "Value"
 msgstr ""
 
-#: source/ColorPicker.cpp:1208 source/ColorSpaceType.cpp:44
+#: source/ColorPicker.cpp:1075 source/ColorSpaceType.cpp:45
 msgid "Red"
 msgstr ""
 
-#: source/ColorPicker.cpp:1208 source/ColorSpaceType.cpp:45
+#: source/ColorPicker.cpp:1075 source/ColorSpaceType.cpp:46
 msgid "Green"
 msgstr ""
 
-#: source/ColorPicker.cpp:1208 source/ColorSpaceType.cpp:46
+#: source/ColorPicker.cpp:1075 source/ColorSpaceType.cpp:47
 msgid "Blue"
 msgstr ""
 
-#: source/ColorPicker.cpp:1222 source/ColorSpaceType.cpp:51
+#: source/ColorPicker.cpp:1089 source/ColorSpaceType.cpp:52
 msgid "Cyan"
 msgstr ""
 
-#: source/ColorPicker.cpp:1222 source/ColorSpaceType.cpp:52
+#: source/ColorPicker.cpp:1089 source/ColorSpaceType.cpp:53
 msgid "Magenta"
 msgstr ""
 
-#: source/ColorPicker.cpp:1222 source/ColorSpaceType.cpp:53
+#: source/ColorPicker.cpp:1089 source/ColorSpaceType.cpp:54
 msgid "Yellow"
 msgstr ""
 
-#: source/ColorPicker.cpp:1222 source/ColorSpaceType.cpp:54
+#: source/ColorPicker.cpp:1089 source/ColorSpaceType.cpp:55
 msgid "Key"
 msgstr ""
 
-#: source/ColorPicker.cpp:1258
+#: source/ColorPicker.cpp:1125
 msgid "Info"
 msgstr ""
 
-#: source/ColorPicker.cpp:1267
+#: source/ColorPicker.cpp:1134
 msgid "Color name:"
 msgstr ""
 
-#: source/ColorPicker.cpp:1280
+#: source/ColorPicker.cpp:1147
 msgid "Contrast:"
 msgstr ""
 
-#: source/ColorPicker.cpp:1285 source/ColorPicker.cpp:1291
+#: source/ColorPicker.cpp:1152 source/ColorPicker.cpp:1158
 msgid "Sample"
 msgstr ""
 
-#: source/ColorPicker.cpp:1324
+#: source/ColorPicker.cpp:1185
 msgid "Color picker"
 msgstr ""
 
@@ -306,141 +324,158 @@ msgstr ""
 msgid "RYB v2"
 msgstr ""
 
-#: source/GenerateScheme.cpp:90
+#: source/GenerateScheme.cpp:93
 msgid "Complementary"
 msgstr ""
 
-#: source/GenerateScheme.cpp:91
+#: source/GenerateScheme.cpp:94
 msgid "Analogous"
 msgstr ""
 
-#: source/GenerateScheme.cpp:92
+#: source/GenerateScheme.cpp:95
 msgid "Triadic"
 msgstr ""
 
-#: source/GenerateScheme.cpp:93
+#: source/GenerateScheme.cpp:96
 msgid "Split-Complementary"
 msgstr ""
 
-#: source/GenerateScheme.cpp:94
+#: source/GenerateScheme.cpp:97
 msgid "Rectangle (tetradic)"
 msgstr ""
 
-#: source/GenerateScheme.cpp:95
+#: source/GenerateScheme.cpp:98
 msgid "Square"
 msgstr ""
 
-#: source/GenerateScheme.cpp:96
+#: source/GenerateScheme.cpp:99
 msgid "Neutral"
 msgstr ""
 
-#: source/GenerateScheme.cpp:97
+#: source/GenerateScheme.cpp:100
 msgid "Clash"
 msgstr ""
 
-#: source/GenerateScheme.cpp:98
+#: source/GenerateScheme.cpp:101
 msgid "Five-Tone"
 msgstr ""
 
-#: source/GenerateScheme.cpp:99
+#: source/GenerateScheme.cpp:102
 msgid "Six-Tone"
 msgstr ""
 
-#: source/GenerateScheme.cpp:119 source/uiDialogGenerate.cpp:76
+#: source/GenerateScheme.cpp:124 source/uiDialogGenerate.cpp:82
 msgid "scheme"
 msgstr ""
 
-#: source/GenerateScheme.cpp:292
-msgid "_Locked"
+#: source/GenerateScheme.cpp:277
+msgid "_Linked"
 msgstr ""
 
-#: source/GenerateScheme.cpp:299
+#: source/GenerateScheme.cpp:284
 msgid "_Reset scheme"
 msgstr ""
 
-#: source/GenerateScheme.cpp:851
+#: source/GenerateScheme.cpp:786
 msgid "Hue:"
 msgstr ""
 
-#: source/GenerateScheme.cpp:858 source/uiDialogVariations.cpp:171
+#: source/GenerateScheme.cpp:793 source/uiDialogVariations.cpp:167
 msgid "Saturation:"
 msgstr ""
 
-#: source/GenerateScheme.cpp:866 source/uiDialogVariations.cpp:156
+#: source/GenerateScheme.cpp:801 source/uiDialogVariations.cpp:153
 msgid "Lightness:"
 msgstr ""
 
-#: source/GenerateScheme.cpp:885 source/uiDialogGenerate.cpp:246
+#: source/GenerateScheme.cpp:820 source/uiDialogGenerate.cpp:227
 msgid "Color wheel:"
 msgstr ""
 
-#: source/GenerateScheme.cpp:919
+#: source/GenerateScheme.cpp:849
 msgid "Scheme generation"
 msgstr ""
 
-#: source/LayoutPreview.cpp:78
+#: source/ImportExport.cpp:442
+msgid "Item size"
+msgstr ""
+
+#: source/ImportExport.cpp:445
+msgid "Background color"
+msgstr ""
+
+#: source/LayoutPreview.cpp:73
 msgid "layout preview"
 msgstr ""
 
-#: source/LayoutPreview.cpp:153
+#: source/LayoutPreview.cpp:138
 msgid "Style item"
 msgstr ""
 
-#: source/LayoutPreview.cpp:162
+#: source/LayoutPreview.cpp:147
 msgid "CSS selector"
 msgstr ""
 
-#: source/LayoutPreview.cpp:184
+#: source/LayoutPreview.cpp:162
 msgid "Assign CSS selectors"
 msgstr ""
 
-#: source/LayoutPreview.cpp:547 source/LayoutPreview.cpp:595
-#: source/uiApp.cpp:690 source/uiApp.cpp:711
+#: source/LayoutPreview.cpp:488 source/LayoutPreview.cpp:536
+#: source/uiApp.cpp:501 source/uiApp.cpp:520
 msgid "File could not be saved"
 msgstr ""
 
-#: source/LayoutPreview.cpp:558 source/uiExport.cpp:457
-#: source/uiExport.cpp:523
+#: source/LayoutPreview.cpp:499 source/uiImportExport.cpp:470
+#: source/uiImportExport.cpp:526
 msgid "Export"
 msgstr ""
 
-#: source/LayoutPreview.cpp:572
+#: source/LayoutPreview.cpp:513
 msgid "Cascading Style Sheets *.css"
 msgstr ""
 
-#: source/LayoutPreview.cpp:666
+#: source/LayoutPreview.cpp:606
 msgid "Layout:"
 msgstr ""
 
-#: source/LayoutPreview.cpp:672
+#: source/LayoutPreview.cpp:612
 msgid "Export CSS File"
 msgstr ""
 
-#: source/LayoutPreview.cpp:673
+#: source/LayoutPreview.cpp:613
 msgid "Export CSS file"
 msgstr ""
 
-#: source/LayoutPreview.cpp:682
+#: source/LayoutPreview.cpp:622
 msgid "_Export CSS File As..."
 msgstr ""
 
-#: source/LayoutPreview.cpp:686
+#: source/LayoutPreview.cpp:626
 msgid "_Assign CSS Selectors..."
 msgstr ""
 
-#: source/LayoutPreview.cpp:759
+#: source/LayoutPreview.cpp:700
 msgid "Layout preview"
 msgstr ""
 
-#: source/ToolColorNaming.cpp:25
+#: source/StandardMenu.cpp:28 source/uiDialogOptions.cpp:265
+#: source/uiDialogOptions.cpp:280
+msgid "_Copy to clipboard"
+msgstr ""
+
+#: source/StandardMenu.cpp:32
+msgid "_Nearest from palette"
+msgstr ""
+
+#: source/ToolColorNaming.cpp:29
 msgid "_Empty"
 msgstr ""
 
-#: source/ToolColorNaming.cpp:26
+#: source/ToolColorNaming.cpp:30
 msgid "_Automatic name"
 msgstr ""
 
-#: source/ToolColorNaming.cpp:27
+#: source/ToolColorNaming.cpp:31
 msgid "_Tool specific"
 msgstr ""
 
@@ -448,490 +483,557 @@ msgstr ""
 msgid "Lightness (Lab)"
 msgstr ""
 
-#: source/Variations.cpp:110
+#: source/Variations.cpp:107
 msgid "variations"
 msgstr ""
 
-#: source/Variations.cpp:225
+#: source/Variations.cpp:222
 msgid "all colors"
 msgstr ""
 
-#: source/Variations.cpp:239
+#: source/Variations.cpp:236
 #, c-format
 msgid "result %d line %d"
 msgstr ""
 
-#: source/Variations.cpp:717
+#: source/Variations.cpp:686
 #: source/transformation/ColorVisionDeficiency.cpp:386
 msgid "Strength:"
 msgstr ""
 
-#: source/Variations.cpp:745 source/uiDialogVariations.cpp:142
+#: source/Variations.cpp:709 source/uiDialogVariations.cpp:146
 msgid "Variations"
 msgstr ""
 
-#: source/uiAbout.cpp:88
+#: source/uiAbout.cpp:79
 msgid "About Gpick"
 msgstr ""
 
-#: source/uiAbout.cpp:121
+#: source/uiAbout.cpp:100
 msgid "Advanced color picker"
 msgstr ""
 
-#: source/uiAbout.cpp:126
-msgid "Copyrights © 2009-2013, Albertas Vyšniauskas and Gpick development team"
+#: source/uiAbout.cpp:104
+msgid "Copyright © 2009-2016, Albertas Vyšniauskas and Gpick development team"
 msgstr ""
 
-#: source/uiAbout.cpp:141
+#: source/uiAbout.cpp:116
 msgid "License"
 msgstr ""
 
-#: source/uiAbout.cpp:142
+#: source/uiAbout.cpp:117
 msgid "Credits"
 msgstr ""
 
-#: source/uiAbout.cpp:143
+#: source/uiAbout.cpp:118
 msgid "Expat License"
 msgstr ""
 
-#: source/uiAbout.cpp:144
+#: source/uiAbout.cpp:119
 msgid "Lua License"
 msgstr ""
 
-#: source/uiApp.cpp:354
+#: source/uiApp.cpp:209
 msgid "New palette"
 msgstr ""
 
-#: source/uiApp.cpp:360
+#: source/uiApp.cpp:215
 msgid "(Imported)"
 msgstr ""
 
-#: source/uiApp.cpp:530 source/uiApp.cpp:545 source/uiApp.cpp:563
-#: source/uiApp.cpp:641
+#: source/uiApp.cpp:368 source/uiApp.cpp:381 source/uiApp.cpp:397
+#: source/uiApp.cpp:464
 msgid "File could not be opened"
 msgstr ""
 
-#: source/uiApp.cpp:531 source/uiApp.cpp:546 source/uiApp.cpp:564
-#: source/uiApp.cpp:642
+#: source/uiApp.cpp:369 source/uiApp.cpp:382 source/uiApp.cpp:398
+#: source/uiApp.cpp:465
 msgid "Open"
 msgstr ""
 
-#: source/uiApp.cpp:576 source/uiExport.cpp:473 source/uiExport.cpp:587
+#: source/uiApp.cpp:411 source/uiImportExport.cpp:327
+#: source/uiImportExport.cpp:478
 msgid "Gpick Palette (*.gpa)"
 msgstr ""
 
-#: source/uiApp.cpp:577 source/uiExport.cpp:474 source/uiExport.cpp:588
+#: source/uiApp.cpp:412 source/uiImportExport.cpp:328
+#: source/uiImportExport.cpp:479
 msgid "GIMP/Inkscape Palette (*.gpl)"
 msgstr ""
 
-#: source/uiApp.cpp:578 source/uiExport.cpp:476 source/uiExport.cpp:589
+#: source/uiApp.cpp:413 source/uiImportExport.cpp:329
+#: source/uiImportExport.cpp:481
 msgid "Adobe Swatch Exchange (*.ase)"
 msgstr ""
 
-#: source/uiApp.cpp:584 source/uiExport.cpp:598
-#: source/tools/PaletteFromImage.cpp:548
+#: source/uiApp.cpp:418 source/uiImportExport.cpp:338
+#: source/tools/PaletteFromImage.cpp:531
 msgid "All files"
 msgstr ""
 
-#: source/uiApp.cpp:589 source/uiExport.cpp:607
+#: source/uiApp.cpp:422 source/uiImportExport.cpp:346
 msgid "All supported formats"
 msgstr ""
 
-#: source/uiApp.cpp:610
+#: source/uiApp.cpp:442
 msgid "Open File"
 msgstr ""
 
-#: source/uiApp.cpp:659 source/uiApp.cpp:691
+#: source/uiApp.cpp:478 source/uiApp.cpp:502
 msgid "Save As"
 msgstr ""
 
-#: source/uiApp.cpp:712
+#: source/uiApp.cpp:521
 msgid "Save"
 msgstr ""
 
-#: source/uiApp.cpp:771
+#: source/uiApp.cpp:579
 msgid "Open Last File"
 msgstr ""
 
-#: source/uiApp.cpp:916
-msgid "Recent _files"
+#: source/uiApp.cpp:710
+msgid "Recent _Files"
 msgstr ""
 
-#: source/uiApp.cpp:946
+#: source/uiApp.cpp:734
 msgid "Ex_port..."
 msgstr ""
 
-#: source/uiApp.cpp:954
+#: source/uiApp.cpp:739
 msgid "Expo_rt Selected..."
 msgstr ""
 
-#: source/uiApp.cpp:962
+#: source/uiApp.cpp:744
 msgid "_Import..."
 msgstr ""
 
-#: source/uiApp.cpp:977
+#: source/uiApp.cpp:749
+msgid "Import _Text File..."
+msgstr ""
+
+#: source/uiApp.cpp:761
 msgid "_File"
 msgstr ""
 
-#: source/uiApp.cpp:985
+#: source/uiApp.cpp:767
 msgid "Edit _Converters..."
 msgstr ""
 
-#: source/uiApp.cpp:989
+#: source/uiApp.cpp:770
 msgid "Display _Filters..."
 msgstr ""
 
-#: source/uiApp.cpp:1001
+#: source/uiApp.cpp:773
+msgid "Color _Dictionaries..."
+msgstr ""
+
+#: source/uiApp.cpp:782
 msgid "_Edit"
 msgstr ""
 
-#: source/uiApp.cpp:1037
+#: source/uiApp.cpp:811
 msgid "_Secondary View"
 msgstr ""
 
-#: source/uiApp.cpp:1043
+#: source/uiApp.cpp:815
 msgid "Palette"
 msgstr ""
 
-#: source/uiApp.cpp:1049
+#: source/uiApp.cpp:820
 msgid "_View"
 msgstr ""
 
-#: source/uiApp.cpp:1055
+#: source/uiApp.cpp:824
 msgid "Palette From _Image..."
 msgstr ""
 
-#: source/uiApp.cpp:1063
+#: source/uiApp.cpp:827
+msgid "Color Space _Sampler..."
+msgstr ""
+
+#: source/uiApp.cpp:830
 msgid "_Tools"
 msgstr ""
 
-#: source/uiApp.cpp:1078
+#: source/uiApp.cpp:840
 msgid "_Help"
 msgstr ""
 
-#: source/uiApp.cpp:1386
-msgid "_Copy to Clipboard"
-msgstr ""
-
-#: source/uiApp.cpp:1402
+#: source/uiApp.cpp:1089
 msgid "_Mix Colors..."
 msgstr ""
 
-#: source/uiApp.cpp:1407
+#: source/uiApp.cpp:1093
 msgid "_Variations..."
 msgstr ""
 
-#: source/uiApp.cpp:1412
+#: source/uiApp.cpp:1097
 msgid "_Generate..."
 msgstr ""
 
-#: source/uiApp.cpp:1421
+#: source/uiApp.cpp:1102
 msgid "C_lear names"
 msgstr ""
 
-#: source/uiApp.cpp:1427
+#: source/uiApp.cpp:1107
 msgid "Autona_me"
 msgstr ""
 
-#: source/uiApp.cpp:1433
+#: source/uiApp.cpp:1112
 msgid "Auto_number..."
 msgstr ""
 
-#: source/uiApp.cpp:1441
+#: source/uiApp.cpp:1118
 msgid "R_everse"
 msgstr ""
 
-#: source/uiApp.cpp:1447
+#: source/uiApp.cpp:1123
 msgid "Group and _sort..."
 msgstr ""
 
-#: source/uiApp.cpp:1455
+#: source/uiApp.cpp:1129
 msgid "_Remove"
 msgstr ""
 
-#: source/uiApp.cpp:1461
+#: source/uiApp.cpp:1134
 msgid "Remove _All"
 msgstr ""
 
-#: source/uiApp.cpp:1869
+#: source/uiApp.cpp:1421
 msgid "Color pic_ker"
 msgstr ""
 
-#: source/uiApp.cpp:1878
+#: source/uiApp.cpp:1535
 msgid "Scheme _generation"
 msgstr ""
 
-#: source/uiApp.cpp:1897
+#: source/uiApp.cpp:1550
 msgid "Lay_out preview"
 msgstr ""
 
-#: source/uiApp.cpp:1947
+#: source/uiApp.cpp:1588
 msgid "Pick colors (Ctrl+P)"
 msgstr ""
 
-#: source/uiApp.cpp:1956
+#: source/uiApp.cpp:1595
 msgid ""
 "File is currently in a non-native format, possible loss of precision and/or "
 "metadata."
 msgstr ""
 
-#: source/uiColorInput.cpp:45
+#: source/uiColorDictionaries.cpp:107
+msgid "Path"
+msgstr ""
+
+#: source/uiColorDictionaries.cpp:115
+msgid "Enable"
+msgstr ""
+
+#: source/uiColorDictionaries.cpp:220
+msgid "Color dictionaries"
+msgstr ""
+
+#: source/uiColorDictionaries.cpp:242
+msgid "Add color dictionary file"
+msgstr ""
+
+#: source/uiColorDictionaries.cpp:246
+msgid "Color dictionary file"
+msgstr ""
+
+#: source/uiColorDictionaries.cpp:264 source/uiColorDictionaries.cpp:276
+msgid "Built in"
+msgstr ""
+
+#: source/uiColorInput.cpp:39
 msgid "Edit color"
 msgstr ""
 
-#: source/uiColorInput.cpp:69
+#: source/uiColorInput.cpp:59
 msgid "Color:"
 msgstr ""
 
-#: source/uiConverter.cpp:56
+#: source/uiConverter.cpp:61
 msgid "Test color"
 msgstr ""
 
-#: source/uiConverter.cpp:74
+#: source/uiConverter.cpp:78
 msgid "error"
 msgstr ""
 
-#: source/uiConverter.cpp:145
+#: source/uiConverter.cpp:149
 msgid "Function name"
 msgstr ""
 
-#: source/uiConverter.cpp:154
+#: source/uiConverter.cpp:158
 msgid "Example"
 msgstr ""
 
-#: source/uiConverter.cpp:196
+#: source/uiConverter.cpp:199
 msgid "Converters"
 msgstr ""
 
-#: source/uiConverter.cpp:224
+#: source/uiConverter.cpp:223
 msgid "Displays:"
 msgstr ""
 
-#: source/uiConverter.cpp:230
+#: source/uiConverter.cpp:229
 msgid "Color list:"
 msgstr ""
 
-#: source/uiDialogAutonumber.cpp:108
+#: source/uiDialogAutonumber.cpp:103
 msgid "Autonumber colors"
 msgstr ""
 
-#: source/uiDialogAutonumber.cpp:122
+#: source/uiDialogAutonumber.cpp:118
 msgid "Name:"
 msgstr ""
 
-#: source/uiDialogAutonumber.cpp:132
+#: source/uiDialogAutonumber.cpp:128
 msgid "Decimal places:"
 msgstr ""
 
-#: source/uiDialogAutonumber.cpp:139
+#: source/uiDialogAutonumber.cpp:135
 msgid "Starting number:"
 msgstr ""
 
-#: source/uiDialogAutonumber.cpp:146
+#: source/uiDialogAutonumber.cpp:142
 msgid "_Decreasing"
 msgstr ""
 
-#: source/uiDialogAutonumber.cpp:152
+#: source/uiDialogAutonumber.cpp:148
 msgid "_Append"
 msgstr ""
 
-#: source/uiDialogAutonumber.cpp:158
+#: source/uiDialogAutonumber.cpp:154
 msgid "Sample:"
 msgstr ""
 
-#: source/uiDialogGenerate.cpp:216
+#: source/uiDialogGenerate.cpp:151 source/uiDialogGenerate.cpp:222
+msgid "Static"
+msgstr ""
+
+#: source/uiDialogGenerate.cpp:201
 msgid "Generate colors"
 msgstr ""
 
-#: source/uiDialogGenerate.cpp:230 source/tools/PaletteFromImage.cpp:599
+#: source/uiDialogGenerate.cpp:210 source/tools/PaletteFromImage.cpp:579
 msgid "Colors:"
 msgstr ""
 
-#: source/uiDialogGenerate.cpp:257
+#: source/uiDialogGenerate.cpp:237
 msgid "Chaos:"
 msgstr ""
 
-#: source/uiDialogGenerate.cpp:263
+#: source/uiDialogGenerate.cpp:243
 msgid "Seed:"
 msgstr ""
 
-#: source/uiDialogGenerate.cpp:271
+#: source/uiDialogGenerate.cpp:250
+msgid "Rotation:"
+msgstr ""
+
+#: source/uiDialogGenerate.cpp:257
 msgid "_Reverse"
 msgstr ""
 
-#: source/uiDialogMix.cpp:76 source/uiDialogMix.cpp:78
+#: source/uiDialogMix.cpp:94 source/uiDialogMix.cpp:96
 msgid "mix node"
 msgstr ""
 
-#: source/uiDialogMix.cpp:81
+#: source/uiDialogMix.cpp:99
 msgid "mix"
 msgstr ""
 
-#: source/uiDialogMix.cpp:235
+#: source/uiDialogMix.cpp:258
 msgid "Mix colors"
 msgstr ""
 
-#: source/uiDialogMix.cpp:262 source/uiDialogVariations.cpp:186
+#: source/uiDialogMix.cpp:284 source/uiDialogVariations.cpp:181
 msgid "Steps:"
 msgstr ""
 
-#: source/uiDialogMix.cpp:270
+#: source/uiDialogMix.cpp:292
 msgid "_Include Endpoints"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:117 source/tools/PaletteFromImage.cpp:589
+#: source/uiDialogOptions.cpp:148 source/tools/PaletteFromImage.cpp:571
 msgid "Options"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:134
+#: source/uiDialogOptions.cpp:156
 msgid "System"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:143
+#: source/uiDialogOptions.cpp:163
 msgid "_Single instance"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:148
+#: source/uiDialogOptions.cpp:167
 msgid "Save/_Restore palette"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:154
+#: source/uiDialogOptions.cpp:171
 msgid "System tray"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:162
+#: source/uiDialogOptions.cpp:178
 msgid "_Minimize to system tray"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:167
+#: source/uiDialogOptions.cpp:182
 msgid "_Close to system tray"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:172
+#: source/uiDialogOptions.cpp:186
 msgid "_Start in system tray"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:178
+#: source/uiDialogOptions.cpp:190
+msgid "Default drag action"
+msgstr ""
+
+#: source/uiDialogOptions.cpp:199
+msgid "M_ove"
+msgstr ""
+
+#: source/uiDialogOptions.cpp:205
+msgid "Cop_y"
+msgstr ""
+
+#: source/uiDialogOptions.cpp:212
+msgid "Hex format"
+msgstr ""
+
+#: source/uiDialogOptions.cpp:221
+msgid "Lower case"
+msgstr ""
+
+#: source/uiDialogOptions.cpp:227
+msgid "Upper case"
+msgstr ""
+
+#: source/uiDialogOptions.cpp:233
 msgid "_Main"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:184
+#: source/uiDialogOptions.cpp:236
 msgid "Display"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:193
+#: source/uiDialogOptions.cpp:243
 msgid "_Refresh rate:"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:201
+#: source/uiDialogOptions.cpp:249
 msgid "_Magnified area size:"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:207
+#: source/uiDialogOptions.cpp:254
 msgid "Floating picker click behaviour"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:226
+#: source/uiDialogOptions.cpp:269
 msgid "'Spacebar' button behaviour"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:244
+#: source/uiDialogOptions.cpp:284
 msgid "_Rotate swatch"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:251
+#: source/uiDialogOptions.cpp:289
 msgid "Enabled color spaces"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:266
+#: source/uiDialogOptions.cpp:302
 msgid "Lab settings"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:278
+#: source/uiDialogOptions.cpp:312
 msgid "_Illuminant:"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:302
+#: source/uiDialogOptions.cpp:335
 msgid "_Observer:"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:321
+#: source/uiDialogOptions.cpp:352
 msgid "Other settings"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:330
+#: source/uiDialogOptions.cpp:359
 msgid "_Mask out of gamut colors"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:336
+#: source/uiDialogOptions.cpp:363
 msgid "_Picker"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:341
+#: source/uiDialogOptions.cpp:366
 msgid "Color name generation"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:350
+#: source/uiDialogOptions.cpp:373
 msgid "_Imprecision postfix"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:356
+#: source/uiDialogOptions.cpp:377
 msgid "Tool color naming"
 msgstr ""
 
-#: source/uiDialogOptions.cpp:381
+#: source/uiDialogOptions.cpp:397
 msgid "_Color names"
 msgstr ""
 
-#: source/uiDialogSort.cpp:135 source/uiDialogSort.cpp:223
+#: source/uiDialogSort.cpp:136 source/uiDialogSort.cpp:224
 msgid "RGB Red"
 msgstr ""
 
-#: source/uiDialogSort.cpp:136 source/uiDialogSort.cpp:224
+#: source/uiDialogSort.cpp:137 source/uiDialogSort.cpp:225
 msgid "RGB Green"
 msgstr ""
 
-#: source/uiDialogSort.cpp:137 source/uiDialogSort.cpp:225
+#: source/uiDialogSort.cpp:138 source/uiDialogSort.cpp:226
 msgid "RGB Blue"
 msgstr ""
 
-#: source/uiDialogSort.cpp:138 source/uiDialogSort.cpp:226
+#: source/uiDialogSort.cpp:139 source/uiDialogSort.cpp:227
 msgid "RGB Grayscale"
 msgstr ""
 
-#: source/uiDialogSort.cpp:139 source/uiDialogSort.cpp:227
+#: source/uiDialogSort.cpp:140 source/uiDialogSort.cpp:228
 msgid "HSL Hue"
 msgstr ""
 
-#: source/uiDialogSort.cpp:140 source/uiDialogSort.cpp:228
+#: source/uiDialogSort.cpp:141 source/uiDialogSort.cpp:229
 msgid "HSL Saturation"
 msgstr ""
 
-#: source/uiDialogSort.cpp:141 source/uiDialogSort.cpp:229
+#: source/uiDialogSort.cpp:142 source/uiDialogSort.cpp:230
 msgid "HSL Lightness"
 msgstr ""
 
-#: source/uiDialogSort.cpp:142 source/uiDialogSort.cpp:230
+#: source/uiDialogSort.cpp:143 source/uiDialogSort.cpp:231
 msgid "Lab Lightness"
 msgstr ""
 
-#: source/uiDialogSort.cpp:143 source/uiDialogSort.cpp:231
+#: source/uiDialogSort.cpp:144 source/uiDialogSort.cpp:232
 msgid "Lab A"
 msgstr ""
 
-#: source/uiDialogSort.cpp:144 source/uiDialogSort.cpp:232
+#: source/uiDialogSort.cpp:145 source/uiDialogSort.cpp:233
 msgid "Lab B"
 msgstr ""
 
-#: source/uiDialogSort.cpp:145 source/uiDialogSort.cpp:233
+#: source/uiDialogSort.cpp:146 source/uiDialogSort.cpp:234
 msgid "LCh Lightness"
 msgstr ""
 
-#: source/uiDialogSort.cpp:146 source/uiDialogSort.cpp:234
+#: source/uiDialogSort.cpp:147 source/uiDialogSort.cpp:235
 msgid "LCh Chroma"
 msgstr ""
 
-#: source/uiDialogSort.cpp:147 source/uiDialogSort.cpp:235
+#: source/uiDialogSort.cpp:148 source/uiDialogSort.cpp:236
 msgid "LCh Hue"
 msgstr ""
 
@@ -963,97 +1065,254 @@ msgstr ""
 msgid "_Reverse order inside groups"
 msgstr ""
 
-#: source/uiDialogVariations.cpp:60
+#: source/uiDialogVariations.cpp:63
 msgid "variation"
 msgstr ""
 
-#: source/uiDialogVariations.cpp:194
+#: source/uiDialogVariations.cpp:189
 msgid "_Use multiplication"
 msgstr ""
 
-#: source/uiExport.cpp:475
-msgid "Alias/WaveFront Material (*.mtl)"
+#: source/uiDialogVariations.cpp:196 source/tools/ColorSpaceSampler.cpp:246
+msgid "_Linearization"
 msgstr ""
 
-#: source/uiExport.cpp:477
-msgid "Text file (*.txt)"
+#: source/uiImportExport.cpp:90
+msgid "Small"
 msgstr ""
 
-#: source/uiExport.cpp:522
-msgid "File could not be exported"
+#: source/uiImportExport.cpp:91
+msgid "Medium"
 msgstr ""
 
-#: source/uiExport.cpp:573 source/uiExport.cpp:654 source/uiExport.cpp:666
+#: source/uiImportExport.cpp:92
+msgid "Big"
+msgstr ""
+
+#: source/uiImportExport.cpp:93 source/uiImportExport.cpp:104
+msgid "User controllable"
+msgstr ""
+
+#: source/uiImportExport.cpp:99
+msgid "White"
+msgstr ""
+
+#: source/uiImportExport.cpp:100
+msgid "Gray"
+msgstr ""
+
+#: source/uiImportExport.cpp:101
+msgid "Black"
+msgstr ""
+
+#: source/uiImportExport.cpp:102
+msgid "First color"
+msgstr ""
+
+#: source/uiImportExport.cpp:103
+msgid "Last color"
+msgstr ""
+
+#: source/uiImportExport.cpp:108
+msgid "Include color names"
+msgstr ""
+
+#: source/uiImportExport.cpp:113
+msgid "Converter:"
+msgstr ""
+
+#: source/uiImportExport.cpp:114
+msgid "Item size:"
+msgstr ""
+
+#: source/uiImportExport.cpp:115
+msgid "Background:"
+msgstr ""
+
+#: source/uiImportExport.cpp:125
+msgid "C style single-line comments"
+msgstr ""
+
+#: source/uiImportExport.cpp:126
+msgid "C style multi-line comments"
+msgstr ""
+
+#: source/uiImportExport.cpp:127
+msgid "Hash single-line comments"
+msgstr ""
+
+#: source/uiImportExport.cpp:131
+msgid "Full hex"
+msgstr ""
+
+#: source/uiImportExport.cpp:133
+msgid "Short hex"
+msgstr ""
+
+#: source/uiImportExport.cpp:134
+msgid "Integer values"
+msgstr ""
+
+#: source/uiImportExport.cpp:135
+msgid "Real values"
+msgstr ""
+
+#: source/uiImportExport.cpp:320 source/uiImportExport.cpp:385
+#: source/uiImportExport.cpp:400
 msgid "Import"
 msgstr ""
 
-#: source/uiExport.cpp:653
+#: source/uiImportExport.cpp:330
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: source/uiImportExport.cpp:331
+msgid "rgb.txt File (rgb.txt)"
+msgstr ""
+
+#: source/uiImportExport.cpp:384
 msgid "File format is not supported"
 msgstr ""
 
-#: source/uiExport.cpp:665
+#: source/uiImportExport.cpp:399 source/uiImportExport.cpp:456
 msgid "File could not be imported"
 msgstr ""
 
-#: source/uiListPalette.cpp:158 source/uiListPalette.cpp:160
+#: source/uiImportExport.cpp:419 source/uiImportExport.cpp:457
+msgid "Import text file"
+msgstr ""
+
+#: source/uiImportExport.cpp:480
+msgid "Alias/WaveFront Material (*.mtl)"
+msgstr ""
+
+#: source/uiImportExport.cpp:482
+msgid "Cascading Style Sheet (*.css)"
+msgstr ""
+
+#: source/uiImportExport.cpp:483
+msgid "Hyper Text Markup Language (*.html, *.htm)"
+msgstr ""
+
+#: source/uiImportExport.cpp:484
+msgid "Text file (*.txt)"
+msgstr ""
+
+#: source/uiImportExport.cpp:525
+msgid "File could not be exported"
+msgstr ""
+
+#: source/uiListPalette.cpp:156 source/uiListPalette.cpp:158
 #, c-format
 msgid "%d color"
 msgid_plural "%d colors"
 msgstr[0] ""
 msgstr[1] ""
 
-#: source/uiListPalette.cpp:166
+#: source/uiListPalette.cpp:164
 msgid "selected"
 msgstr ""
 
-#: source/uiListPalette.cpp:172 source/uiListPalette.cpp:174
+#: source/uiListPalette.cpp:170 source/uiListPalette.cpp:172
 #, c-format
 msgid "Total %d color"
 msgid_plural "Total %d colors"
 msgstr[0] ""
 msgstr[1] ""
 
-#: source/uiListPalette.cpp:353
+#: source/uiListPalette.cpp:329
 msgid "Preview"
 msgstr ""
 
-#: source/uiListPalette.cpp:708 source/uiListPalette.cpp:717
+#: source/uiListPalette.cpp:664 source/uiListPalette.cpp:673
 msgid "Color"
 msgstr ""
 
-#: source/uiListPalette.cpp:726 source/uiTransformations.cpp:183
+#: source/uiListPalette.cpp:682
 msgid "Name"
 msgstr ""
 
-#: source/uiStatusIcon.cpp:67
+#: source/uiStatusIcon.cpp:56
 msgid "_Show Main Window"
 msgstr ""
 
-#: source/uiStatusIcon.cpp:74
+#: source/uiStatusIcon.cpp:60
 msgid "_Quit"
 msgstr ""
 
-#: source/uiTransformations.cpp:245
+#: source/uiTransformations.cpp:197
+msgid "Available filters"
+msgstr ""
+
+#: source/uiTransformations.cpp:200
+msgid "Active filters"
+msgstr ""
+
+#: source/uiTransformations.cpp:240 source/uiTransformations.cpp:345
+msgid "No filter selected"
+msgstr ""
+
+#: source/uiTransformations.cpp:293
 msgid "Display filters"
 msgstr ""
 
-#: source/uiTransformations.cpp:259
-msgid "_Enabled"
+#: source/uiTransformations.cpp:303
+msgid "_Enable display filters"
 msgstr ""
 
-#: source/tools/PaletteFromImage.cpp:514
+#: source/tools/ColorSpaceSampler.cpp:76
+msgid "color space"
+msgstr ""
+
+#: source/tools/ColorSpaceSampler.cpp:221
+msgid "Color space sampler"
+msgstr ""
+
+#: source/tools/ColorSpaceSampler.cpp:234
+msgid "Color space:"
+msgstr ""
+
+#: source/tools/ColorSpaceSampler.cpp:238
+msgid "HSL"
+msgstr ""
+
+#: source/tools/ColorSpaceSampler.cpp:252
+msgid "Sample count"
+msgstr ""
+
+#: source/tools/ColorSpaceSampler.cpp:253
+msgid "Minimal value"
+msgstr ""
+
+#: source/tools/ColorSpaceSampler.cpp:254
+msgid "Maximal value"
+msgstr ""
+
+#: source/tools/ColorSpaceSampler.cpp:258
+msgid "X axis"
+msgstr ""
+
+#: source/tools/ColorSpaceSampler.cpp:259
+msgid "Y axis"
+msgstr ""
+
+#: source/tools/ColorSpaceSampler.cpp:260
+msgid "Z axis"
+msgstr ""
+
+#: source/tools/PaletteFromImage.cpp:501
 msgid "Palette from image"
 msgstr ""
 
-#: source/tools/PaletteFromImage.cpp:527
+#: source/tools/PaletteFromImage.cpp:511
 msgid "Image"
 msgstr ""
 
-#: source/tools/PaletteFromImage.cpp:536
+#: source/tools/PaletteFromImage.cpp:520
 msgid "Image file"
 msgstr ""
 
-#: source/tools/PaletteFromImage.cpp:556
+#: source/tools/PaletteFromImage.cpp:539
 msgid "All images"
 msgstr ""
 
@@ -1126,23 +1385,23 @@ msgstr ""
 msgid "Clip top-end"
 msgstr ""
 
-#: share/gpick/init.lua:173
+#: share/gpick/init.lua:181
 msgid "Web: hex code"
 msgstr ""
 
-#: share/gpick/init.lua:178
+#: share/gpick/init.lua:186
 msgid "Web: hex code (3 digits)"
 msgstr ""
 
-#: share/gpick/init.lua:183
+#: share/gpick/init.lua:191
 msgid "Web: hex code (no hash symbol)"
 msgstr ""
 
-#: share/gpick/init.lua:188
+#: share/gpick/init.lua:196
 msgid "CSS: hue saturation lightness"
 msgstr ""
 
-#: share/gpick/init.lua:193
+#: share/gpick/init.lua:201
 msgid "CSS: red green blue"
 msgstr ""
 
